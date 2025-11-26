@@ -1,0 +1,66 @@
+.test-runner {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border: 1px solid #ddd;
+}
+
+.test-runner-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.btn-clear {
+  padding: 8px 16px;
+  background: #f44336;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.scenarios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.scenario-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+.scenario-card h3 {
+  margin: 0 0 10px 0;
+}
+
+.scenario-card p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.btn-run {
+  width: 100%;
+  padding: 10px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.results-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-table th,
+.results-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.results-table th {
+  background: #f5f5f5;
+}
